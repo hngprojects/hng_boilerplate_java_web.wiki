@@ -1,4 +1,4 @@
-Welcome to the hng_boilerplate_java_web wiki!
+# HNG Boilerplate Java Web Application
 
 
 The application is available at the following locations:

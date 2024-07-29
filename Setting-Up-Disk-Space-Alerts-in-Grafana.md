@@ -1,4 +1,4 @@
-# This guide walks you through the process of setting up disk space alerts in Grafana.
+# This guide walks you through the process of setting up alerts in Grafana for instance disk space alert.
 
 ## Steps
 

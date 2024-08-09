@@ -1,3 +1,27 @@
+# Dora exporter Setup
+
+DORA Exporter is 
+
+## Creating the DORA Exporter
+......
+
+### Setting up the Exporter with Prometheus
+- In your `prometheus.yml` file, add the below configuration:
+```
+
+```
+
+- Save and Exit the file
+
+- Restart Prometheus to apply the changes
+```
+sudo systemctl restart prometheus.service
+```
+
+- Navigate to the Prometheus UI. Under status > targets, and you should see the Dora Exporter being monitored
+
+
+
 ## Install using the apt repository
 
 Before you install Docker Engine for the first time on a new host machine, you need to set up the Docker repository. Afterward, you can install and update Docker from the repository.

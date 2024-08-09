@@ -385,6 +385,9 @@ To visualize the metrics being collected from your pipeline, you can create a da
 - Run PROMQL queries against the DORA metrics exposed via Prometheus
 - Save your dashboard
 
+<img width="1680" alt="Screenshot 2024-08-09 at 13 07 19" src="https://github.com/user-attachments/assets/606d973b-8ddd-43c0-8770-93a848a20713">
+
+
 # Docker Setup
 
 ## Install using the apt repository

@@ -244,8 +244,8 @@ def calculate_mean_time_to_recovery(deployments: List[Dict]) -> None:
 def run_exporter() -> None:
 
     ## Run the DORA Exporter and start the Prometheus HTTP server.
-    start_http_server(8001)
-    logger.info('Prometheus metrics server started on port 8001')
+    start_http_server(8090)
+    logger.info('Prometheus metrics server started on port 8090')
 
     while True:
         try:

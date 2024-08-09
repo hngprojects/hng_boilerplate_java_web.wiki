@@ -349,6 +349,8 @@ sudo journalctl -u dora-exporter
 ```
 sudo ufw allow 8090/tcp
 ```
+- In your browser, you should see the metrics being exposed
+
 
 ### Set up Prometheus to scrape metrics from the exporter
 -  Locate your`prometheus.yml` file, depending on your setup, it may be in `/etc/prometheus/prometheus.yml`.
@@ -371,7 +373,17 @@ scrape_configs:
 sudo systemctl restart prometheus.service
 ```
 
-- Navigate to the Prometheus UI. Under status > targets, you should see the Dora Exporter being monitored.
+- Navigate to the Prometheus UI. Under Status > Targets, you should see the Dora Exporter being monitored.
+<img width="1680" alt="Screenshot 2024-08-09 at 09 54 05" src="https://github.com/user-attachments/assets/32c1c768-d0ea-4459-917f-030a1e38d199">
+
+## Setup visualization dashboards with Grafana
+
+To visualize the metrics being collected from your pipeline, you can create a dashboard in Grafana.
+
+- In your Grafana UI, under `Connections`, add Prometheus as a data source.
+- In the dashboard tab, create a new dashboard for the DORA metrics.
+- Run PROMQL queries against the DORA metrics exposed via Prometheus
+- Save your dashboard
 
 # Docker Setup
 

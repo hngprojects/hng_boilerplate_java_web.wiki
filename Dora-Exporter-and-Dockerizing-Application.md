@@ -268,7 +268,7 @@ What this does:
 
 This Python script implements a DORA (DevOps Research and Assessment) metrics exporter for Prometheus. Here's a summary of its functionality:
 
-1. It fetches deployment and commit data from GitHub for a specified organization and repository.
+1. It fetches deployment and commits data from GitHub for a specified organization and repository.
 2. It calculates and exposes four key DORA metrics:
 
   - Deployment Frequency
@@ -285,7 +285,7 @@ This Python script implements a DORA (DevOps Research and Assessment) metrics ex
   - Updates the Prometheus Gauges
   - Waits for 60 seconds before the next iteration
 
-6. The Prometheus HTTP server is started on port 8001, making these metrics available for scraping.
+6. The Prometheus HTTP server is started on port 8090, making these metrics available for scraping.
 7. Extensive logging is implemented to track the script's operations and any errors that occur.
 8. Environment variables are used to configure the GitHub organization, repository, and authentication token.
 9. Error handling is implemented to manage potential issues with API requests or data processing.

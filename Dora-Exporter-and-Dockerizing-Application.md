@@ -265,24 +265,25 @@ if __name__ == "__main__":
 ```
 
 What this does:
+
 This Python script implements a DORA (DevOps Research and Assessment) metrics exporter for Prometheus. Here's a summary of its functionality:
 
 1. It fetches deployment and commit data from GitHub for a specified organization and repository.
 2. It calculates and exposes four key DORA metrics:
 
-- Deployment Frequency
-- Lead Time for Changes
-- Change Failure Rate
-- Mean Time to Recovery (MTTR)
+  - Deployment Frequency
+  - Lead Time for Changes
+  - Change Failure Rate
+  - Mean Time to Recovery (MTTR)
 
 3. These metrics are calculated for three branches: dev, staging, and main.
 4. The script uses the Prometheus client library to create Gauge metrics for each DORA metric.
 5. It runs a continuous loop that:
 
-- Fetches the latest data from GitHub
-- Calculates the metrics
-- Updates the Prometheus Gauges
-- Waits for 60 seconds before the next iteration
+  - Fetches the latest data from GitHub
+  - Calculates the metrics
+  - Updates the Prometheus Gauges
+  - Waits for 60 seconds before the next iteration
 
 6. The Prometheus HTTP server is started on port 8001, making these metrics available for scraping.
 7. Extensive logging is implemented to track the script's operations and any errors that occur.

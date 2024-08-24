@@ -89,6 +89,7 @@ jobs:
       - name: Start Application
         run:  java -jar target/aivideo_be_java-0.0.1-SNAPSHOT.jar & sleep 15
 ```
+This configuration builds and starts the application when a PR is made. This checks the code changes and ensures no errors are made and the application starts successfully. If the CI passes, the application can be merged into the dev branch for deployment.
 
 For the CD
 ```
@@ -153,12 +154,28 @@ jobs:
             sudo systemctl daemon-reload
             sudo systemctl restart aivideo_java_dev.service
 ```
-<img width="911" alt="Screenshot 2024-08-25 at 00 22 31" src="https://github.com/user-attachments/assets/ab79fd28-853f-412c-a5c1-a405b07541e1">
+This configuration uses the aividci runner to build the application deployed on the dev branch, copies the Jar file to the deployment server, fetches changes from the dev branch, and starts the application in the server.
 
+## Starting the application as a Service
+To prevent app downtime in case of server restart, the application was configured to start as a service using systemd.
+```
+[Unit]
+Description=AI Video Development
+After=network.target
+
+[Service]
+User=teamjava
+Group=teamjava
+WorkingDirectory=/home/teamjava/aivideo_be_java
+ExecStart=/usr/bin/java -jar /home/teamjava/aivideo_be_java/target/aivideo_be_java-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev
+
+[Install]
+WantedBy=multi-user.target
+```
 
 ## Nginx Config Changes
 
-Nginx configuration was updated in the server so that the application can be accessible at the /videosuite endpoint
+Nginx configuration was updated in the server so that the application can be accessible at the `/videosuite` endpoint
 
 ```
 # Define upstream services
@@ -322,3 +339,4 @@ server {
 
 }
 ```
+<img width="911" alt="Screenshot 2024-08-25 at 00 22 31" src="https://github.com/user-attachments/assets/ab79fd28-853f-412c-a5c1-a405b07541e1">

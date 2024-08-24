@@ -62,6 +62,7 @@ jobs:
 ### Objective:
 To move the HNG_Video_Suite application to a new server environment, ensuring minimal downtime and preserving data integrity.
 
+### Conversation
 The HNG_Video_Suite application was successfully migrated to a new server to improve performance and scalability. The migration process began with setting up the new server environment, which included installing necessary software, configuring security measures, and ensuring the server was ready to host the application. Data migration followed, involving the transfer of databases, media files, and configuration files to the new server. The application configuration was updated, including environment variables and configuration files, to reflect the new server's settings. After Configuration was done, Thorough testing was conducted to ensure the application functioned correctly post-migration.
 
  ```
@@ -78,5 +79,3 @@ This process is to copy the repository from the server to my local machine then 
 ## Configuration of the `application.properties` File
 The application.properties file for the HNG_Video_Suite application was configured to align with the new server environment and also connected with aivide_be_java in the old server. This configuration included updating the database connection settings to point to the old server's database, setting the rabbitmq settings to avoid conflicts. The configuration process was crucial in ensuring that the application ran smoothly on the new server, maintaining its functionality and performance.
 
-Updating the `application.properties` to match the aivideo
-![Screenshot 2024-08-24 205233](https://github.com/user-attachments/assets/05852f18-3d17-410a-ba03-bbb74a18030b)

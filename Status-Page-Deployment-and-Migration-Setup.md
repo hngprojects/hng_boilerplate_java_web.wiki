@@ -1,5 +1,11 @@
 # Status Page Deployment, Migration of HNG_Video_Suite and Monitoring of Infrastructure
 
+- Overview
+- Status Page Deployment for the Boilerplate
+- Migration of the HNG_Video_Suite to the New Server
+- Configuration of the `application.properties` File
+
+
 ## Overview
 This documentation provides a detailed account of the tasks performed to deploy a status page for our boilerplate project, migrate the HNG_Video_Suite application to a new server, and configure the `application.properties` file. Each task is crucial to ensuring the stability, performance, and seamless operation of our services.
 
@@ -9,7 +15,7 @@ This documentation provides a detailed account of the tasks performed to deploy 
 ### Objective: 
 To create and deploy a status page for monitoring the health and status of your boilerplate project. This page provides real-time insights into the system's operational status, ensuring we informed of any potential issues or downtime.
 
-Setting up the .yaml file for deploying the status page
+Setting up the `.yaml` file for deploying the status page
 
 ```
 name: API Test and Status Update
